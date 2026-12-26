@@ -1,0 +1,20 @@
+{
+  "title": "The Butter-Pat Heist: Tiny Hamster, Giant Croissant, Impossibly Small Door",
+  "competition": "u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f",
+  "entrypoint": "main.py",
+  "runtime": "python3.13 (stdlib only, -P -s)",
+  "output": {
+    "path": "/output/entry.png",
+    "format": "jpeg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 827510,
+    "sha256": "8b62a4971a02df06810e778b140c6331ebe3bf5b8e180ad56bc9de0d82b32bd7"
+  },
+  "judged_on": "One wordless comedy picture of a tiny determined hamster dragging a giant bakery croissant across a cozy kitchen counter, judged on scene fit, instant wordless comic read (no text/captions/SFX), visual storytelling from effort to outcome, picture-book charm and craft, and fresh comic idea without clutter.",
+  "scene_summary": "A warm gouache-and-watercolor picture-book illustration bathed in golden morning sunlight on a clean honey-oak butcher-block kitchen counter. On the far right, a wooden breadboard with a resting serrated bread knife marks where the colossal flaky golden croissant is being rescued from. At center, the giant croissant rides atop a squished melting pat of yellow butter leaving flaky crumbs across the wood. At center-left, a tiny fluffy golden hamster braces its pink hind feet and leans back with squinted eyes, puffed cheeks, and fierce determination as both tiny front paws grip the croissant's curled tip. On the far left sits the silent visual punchline: a tiny arched wooden hideout hole with a neat blue-striped napkin welcome mat that is comically too small for the giant pastry to ever fit through. Zero text anywhere.",
+  "layout": {
+    "main.py": "Validates SHA-256 digest, JPEG SOI/EOI markers, exact 1024x1024 dimensions, and <= 1 MiB budget, then writes hamster_croissant.jpg atomically and deterministically to /output/entry.png.",
+    "hamster_croissant.jpg": "1024x1024 wordless picture-book illustration (827,510 bytes)."
+  }
+}
